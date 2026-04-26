@@ -1,0 +1,6 @@
+{
+  "name": "ScoreCheck",
+  "description": "A student academic tracking application for viewing grades, announcements, and profile information with a gentle academic aesthetic.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

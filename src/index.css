@@ -1,0 +1,48 @@
+@import url('https://fonts.googleapis.com/css2?family=Itim&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-itim: "Itim", cursive;
+  
+  --color-primary: #866FAE;
+  --color-primary-container: #AA5587;
+  --color-on-primary-container: #ffffff;
+  
+  --color-secondary: #AA5587;
+  --color-secondary-container: #f5f0f7;
+  --color-on-secondary-container: #866FAE;
+  
+  --color-tertiary: #bba7d1;
+  --color-tertiary-container: #fcfaff;
+  
+  --color-surface: #f9f9f9;
+  --color-surface-container-low: #f4f4f4;
+  --color-surface-container-lowest: #ffffff;
+  
+  --color-on-surface: #2d2d2d;
+  --color-on-surface-variant: #51434a;
+  
+  --color-outline: #83737a;
+  --color-outline-variant: #d5c1ca;
+  
+  --color-error: #ba1a1a;
+  --color-error-container: #ffdad6;
+
+  --radius-xl: 1.5rem;
+  --radius-lg: 1rem;
+}
+
+@layer base {
+  body {
+    @apply font-itim bg-surface text-on-surface;
+  }
+}
+
+.material-symbols-outlined {
+  font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}
+
+.material-symbols-fill {
+  font-variation-settings: 'FILL' 1, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+}
